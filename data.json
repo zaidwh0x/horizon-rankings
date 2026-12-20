@@ -1,0 +1,400 @@
+{
+ "generated_at": "2026-12-20T21:26:15Z",
+ "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
+ "tiers": [
+  "HT1",
+  "LT1",
+  "HT2",
+  "LT2",
+  "HT3",
+  "LT3",
+  "HT4",
+  "LT4",
+  "HT5",
+  "LT5"
+ ],
+ "points": {
+  "HT1": 10,
+  "LT1": 9,
+  "HT2": 8,
+  "LT2": 7,
+  "HT3": 6,
+  "LT3": 5,
+  "HT4": 4,
+  "LT4": 3,
+  "HT5": 2,
+  "LT5": 1
+ },
+ "tier_colors": {
+  "HT1": "#ffcc4a",
+  "LT1": "#f5b142",
+  "HT2": "#d2e0f0",
+  "LT2": "#a6bed6",
+  "HT3": "#60b4ff",
+  "LT3": "#50a0eb",
+  "HT4": "#3cdcc8",
+  "LT4": "#50c882",
+  "HT5": "#96a0b2",
+  "LT5": "#707c90"
+ },
+ "titles": [
+  {
+   "min": 60,
+   "name": "Combat Master",
+   "color": "#ffcc4a"
+  },
+  {
+   "min": 40,
+   "name": "Combat Ace",
+   "color": "#f05a5a"
+  },
+  {
+   "min": 25,
+   "name": "Combat Specialist",
+   "color": "#2eaa69"
+  },
+  {
+   "min": 12,
+   "name": "Combat Cadet",
+   "color": "#3c8cdc"
+  },
+  {
+   "min": 4,
+   "name": "Combat Novice",
+   "color": "#64748c"
+  },
+  {
+   "min": 0,
+   "name": "Rookie",
+   "color": "#4e5a6e"
+  }
+ ],
+ "gamemodes": [
+  {
+   "name": "Crystal",
+   "icon": "crystal"
+  },
+  {
+   "name": "Sword",
+   "icon": "sword"
+  },
+  {
+   "name": "Axe",
+   "icon": "axe"
+  },
+  {
+   "name": "SMP",
+   "icon": "orb_green"
+  },
+  {
+   "name": "UHC",
+   "icon": "heart"
+  },
+  {
+   "name": "Netherite Pot",
+   "icon": "helmet"
+  },
+  {
+   "name": "Diamond Pot",
+   "icon": "potion_blue"
+  },
+  {
+   "name": "Mace",
+   "icon": "mace"
+  }
+ ],
+ "players": [
+  {
+   "rank": 1,
+   "name": "HeroGamer1095",
+   "points": 36,
+   "best": "HT3",
+   "tiers": {
+    "Axe": "LT3",
+    "Crystal": "HT4",
+    "Diamond Pot": "LT3",
+    "Mace": "LT4",
+    "Netherite Pot": "LT3",
+    "SMP": "HT4",
+    "Sword": "HT3",
+    "UHC": "HT4"
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Dager gamer1",
+   "points": 29,
+   "best": "HT4",
+   "tiers": {
+    "Axe": "HT4",
+    "Crystal": "LT4",
+    "Diamond Pot": "HT4",
+    "Mace": "HT4",
+    "Netherite Pot": "LT4",
+    "SMP": "LT4",
+    "Sword": "HT4",
+    "UHC": "HT4"
+   }
+  },
+  {
+   "rank": 3,
+   "name": "MIDKNIGHT8227",
+   "points": 27,
+   "best": "LT3",
+   "tiers": {
+    "Axe": "HT4",
+    "Diamond Pot": "LT3",
+    "Mace": "HT4",
+    "Netherite Pot": "LT3",
+    "Sword": "LT3",
+    "UHC": "HT4"
+   }
+  },
+  {
+   "rank": 4,
+   "name": "WALLIIBABA",
+   "points": 27,
+   "best": "HT4",
+   "tiers": {
+    "Axe": "HT4",
+    "Crystal": "LT4",
+    "Diamond Pot": "LT4",
+    "Mace": "HT4",
+    "Netherite Pot": "LT4",
+    "SMP": "LT4",
+    "Sword": "HT4",
+    "UHC": "LT4"
+   }
+  },
+  {
+   "rank": 5,
+   "name": "TGR_DEVIL555",
+   "points": 24,
+   "best": "LT4",
+   "tiers": {
+    "Axe": "LT4",
+    "Crystal": "LT4",
+    "Diamond Pot": "LT4",
+    "Mace": "LT4",
+    "Netherite Pot": "LT4",
+    "SMP": "LT4",
+    "Sword": "LT4",
+    "UHC": "LT4"
+   }
+  },
+  {
+   "rank": 6,
+   "name": "ff pro ry",
+   "points": 22,
+   "best": "HT4",
+   "tiers": {
+    "Axe": "HT4",
+    "Crystal": "LT4",
+    "Diamond Pot": "HT5",
+    "Mace": "LT4",
+    "Netherite Pot": "LT4",
+    "Sword": "HT4",
+    "UHC": "LT4"
+   }
+  },
+  {
+   "rank": 7,
+   "name": "AZIBGAMINGYT",
+   "points": 20,
+   "best": "LT3",
+   "tiers": {
+    "Axe": "LT4",
+    "Crystal": "HT4",
+    "Mace": "LT3",
+    "SMP": "HT5",
+    "Sword": "LT4",
+    "UHC": "LT4"
+   }
+  },
+  {
+   "rank": 8,
+   "name": "SweetCatPookie",
+   "points": 17,
+   "best": "HT4",
+   "tiers": {
+    "Axe": "HT4",
+    "Diamond Pot": "LT4",
+    "Netherite Pot": "LT4",
+    "Sword": "LT4",
+    "UHC": "HT4"
+   }
+  },
+  {
+   "rank": 9,
+   "name": "sendourah",
+   "points": 16,
+   "best": "LT4",
+   "tiers": {
+    "Axe": "LT4",
+    "Crystal": "HT5",
+    "Diamond Pot": "LT4",
+    "Netherite Pot": "HT5",
+    "Sword": "LT4",
+    "UHC": "LT4"
+   }
+  },
+  {
+   "rank": 10,
+   "name": "ITZANKIT3635",
+   "points": 13,
+   "best": "LT3",
+   "tiers": {
+    "Mace": "LT3",
+    "Sword": "HT4",
+    "UHC": "HT4"
+   }
+  },
+  {
+   "rank": 11,
+   "name": "ZaidWh0",
+   "points": 9,
+   "best": "LT3",
+   "tiers": {
+    "Axe": "LT5",
+    "Diamond Pot": "LT5",
+    "SMP": "LT5",
+    "Sword": "LT3",
+    "UHC": "LT5"
+   }
+  },
+  {
+   "rank": 12,
+   "name": "DaiviK2376",
+   "points": 5,
+   "best": "LT3",
+   "tiers": {
+    "Sword": "LT3"
+   }
+  },
+  {
+   "rank": 13,
+   "name": "PrinceErmineMC",
+   "points": 4,
+   "best": "HT4",
+   "tiers": {
+    "Sword": "HT4"
+   }
+  },
+  {
+   "rank": 14,
+   "name": "harpyeagleMc",
+   "points": 1,
+   "best": "LT5",
+   "tiers": {
+    "Mace": "LT5"
+   }
+  }
+ ],
+ "recent": [
+  {
+   "name": "AZIBGAMINGYT",
+   "gamemode": "Crystal",
+   "from": null,
+   "to": "HT4",
+   "at": "2026-12-20T20:46:51Z"
+  },
+  {
+   "name": "ITZANKIT3635",
+   "gamemode": "UHC",
+   "from": null,
+   "to": "HT4",
+   "at": "2026-12-20T20:30:49Z"
+  },
+  {
+   "name": "ZaidWh0",
+   "gamemode": "Sword",
+   "from": "LT5",
+   "to": "LT3",
+   "at": "2026-12-20T20:28:05Z"
+  },
+  {
+   "name": "AZIBGAMINGYT",
+   "gamemode": "Axe",
+   "from": null,
+   "to": "LT4",
+   "at": "2026-12-20T19:34:03Z"
+  },
+  {
+   "name": "AZIBGAMINGYT",
+   "gamemode": "Sword",
+   "from": null,
+   "to": "LT4",
+   "at": "2026-12-20T19:33:36Z"
+  },
+  {
+   "name": "MIDKNIGHT8227",
+   "gamemode": "Axe",
+   "from": null,
+   "to": "HT4",
+   "at": "2026-12-20T17:58:36Z"
+  },
+  {
+   "name": "MIDKNIGHT8227",
+   "gamemode": "Axe",
+   "from": "LT3",
+   "to": null,
+   "at": "2026-12-20T17:57:30Z"
+  },
+  {
+   "name": "MIDKNIGHT8227",
+   "gamemode": "Netherite Pot",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-20T17:55:35Z"
+  },
+  {
+   "name": "MIDKNIGHT8227",
+   "gamemode": "Diamond Pot",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-20T17:55:16Z"
+  },
+  {
+   "name": "MIDKNIGHT8227",
+   "gamemode": "UHC",
+   "from": null,
+   "to": "HT4",
+   "at": "2026-12-20T17:54:25Z"
+  },
+  {
+   "name": "MIDKNIGHT8227",
+   "gamemode": "Mace",
+   "from": null,
+   "to": "HT4",
+   "at": "2026-12-20T17:53:55Z"
+  },
+  {
+   "name": "MIDKNIGHT8227",
+   "gamemode": "Axe",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-20T17:53:17Z"
+  },
+  {
+   "name": "MIDKNIGHT8227",
+   "gamemode": "Sword",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-20T17:52:54Z"
+  },
+  {
+   "name": "SweetCatPookie",
+   "gamemode": "Netherite Pot",
+   "from": null,
+   "to": "LT4",
+   "at": "2026-12-20T17:27:51Z"
+  },
+  {
+   "name": "SweetCatPookie",
+   "gamemode": "Diamond Pot",
+   "from": null,
+   "to": "LT4",
+   "at": "2026-12-20T17:27:29Z"
+  }
+ ]
+}
