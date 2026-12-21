@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:44:48Z",
+ "generated_at": "2026-12-21T07:11:28Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -264,9 +264,10 @@
   {
    "rank": 12,
    "name": "DaiviK2376",
-   "points": 5,
+   "points": 9,
    "best": "LT3",
    "tiers": {
+    "Axe": "HT4",
     "Sword": "LT3"
    }
   },
@@ -309,6 +310,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "DaiviK2376",
+   "gamemode": "Axe",
+   "from": null,
+   "to": "HT4",
+   "at": "2026-12-21T07:06:59Z"
+  },
   {
    "name": "Galaxyhunter962",
    "gamemode": "Sword",
@@ -406,13 +414,6 @@
    "from": null,
    "to": "HT4",
    "at": "2026-12-20T17:54:25Z"
-  },
-  {
-   "name": "MIDKNIGHT8227",
-   "gamemode": "Mace",
-   "from": null,
-   "to": "HT4",
-   "at": "2026-12-20T17:53:55Z"
   }
  ]
 }
