@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:48:55Z",
+ "generated_at": "2026-12-21T03:57:44Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -279,7 +279,8 @@
    "best": "HT4",
    "tiers": {
     "Sword": "HT4"
-   }
+   },
+   "skin_url": "https://raw.githubusercontent.com/zaidwh0x/horizon-rankings/main/skins/1574501208587239484_1575587212295147553.png"
   },
   {
    "rank": 14,
