@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:57:44Z",
+ "generated_at": "2026-12-21T04:08:55Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -122,22 +122,6 @@
   },
   {
    "rank": 2,
-   "name": "Dager gamer1",
-   "points": 29,
-   "best": "HT4",
-   "tiers": {
-    "Axe": "HT4",
-    "Crystal": "LT4",
-    "Diamond Pot": "HT4",
-    "Mace": "HT4",
-    "Netherite Pot": "LT4",
-    "SMP": "LT4",
-    "Sword": "HT4",
-    "UHC": "HT4"
-   }
-  },
-  {
-   "rank": 3,
    "name": "MIDKNIGHT8227",
    "points": 27,
    "best": "LT3",
@@ -151,7 +135,7 @@
    }
   },
   {
-   "rank": 4,
+   "rank": 3,
    "name": "WALLIIBABA",
    "points": 27,
    "best": "HT4",
@@ -167,7 +151,7 @@
    }
   },
   {
-   "rank": 5,
+   "rank": 4,
    "name": "TGR_DEVIL555",
    "points": 24,
    "best": "LT4",
@@ -183,7 +167,7 @@
    }
   },
   {
-   "rank": 6,
+   "rank": 5,
    "name": "ff pro ry",
    "points": 22,
    "best": "HT4",
@@ -195,6 +179,20 @@
     "Netherite Pot": "LT4",
     "Sword": "HT4",
     "UHC": "LT4"
+   }
+  },
+  {
+   "rank": 6,
+   "name": "Dager gamer1",
+   "points": 22,
+   "best": "HT4",
+   "tiers": {
+    "Axe": "HT4",
+    "Crystal": "LT4",
+    "Mace": "HT4",
+    "Netherite Pot": "LT4",
+    "Sword": "HT4",
+    "UHC": "HT4"
    }
   },
   {
@@ -303,6 +301,20 @@
  ],
  "recent": [
   {
+   "name": "Dager gamer1",
+   "gamemode": "Diamond Pot",
+   "from": "HT4",
+   "to": null,
+   "at": "2026-12-21T04:07:46Z"
+  },
+  {
+   "name": "Dager gamer1",
+   "gamemode": "SMP",
+   "from": "LT4",
+   "to": null,
+   "at": "2026-12-21T04:07:16Z"
+  },
+  {
    "name": "HeroGamer1096",
    "gamemode": "Sword",
    "from": null,
@@ -392,20 +404,6 @@
    "from": null,
    "to": "LT3",
    "at": "2026-12-20T17:53:17Z"
-  },
-  {
-   "name": "MIDKNIGHT8227",
-   "gamemode": "Sword",
-   "from": null,
-   "to": "LT3",
-   "at": "2026-12-20T17:52:54Z"
-  },
-  {
-   "name": "SweetCatPookie",
-   "gamemode": "Netherite Pot",
-   "from": null,
-   "to": "LT4",
-   "at": "2026-12-20T17:27:51Z"
   }
  ]
 }
