@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T05:05:09Z",
+ "generated_at": "2026-12-22T07:25:09Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -275,6 +275,16 @@
   },
   {
    "rank": 13,
+   "name": "DarkPrim9715",
+   "points": 6,
+   "best": "LT4",
+   "tiers": {
+    "Axe": "LT4",
+    "Sword": "LT4"
+   }
+  },
+  {
+   "rank": 14,
    "name": "HeroGamer1096",
    "points": 4,
    "best": "HT4",
@@ -284,7 +294,7 @@
    "skin_url": "https://raw.githubusercontent.com/zaidwh0x/horizon-rankings/main/skins/1574501208587239484_1575587212295147553.png"
   },
   {
-   "rank": 14,
+   "rank": 15,
    "name": "PrinceErmineMC",
    "points": 4,
    "best": "HT4",
@@ -293,7 +303,7 @@
    }
   },
   {
-   "rank": 15,
+   "rank": 16,
    "name": "Galaxyhunter962",
    "points": 2,
    "best": "HT5",
@@ -302,7 +312,7 @@
    }
   },
   {
-   "rank": 16,
+   "rank": 17,
    "name": "harpyeagleMc",
    "points": 1,
    "best": "LT5",
@@ -312,6 +322,20 @@
   }
  ],
  "recent": [
+  {
+   "name": "DarkPrim9715",
+   "gamemode": "Axe",
+   "from": null,
+   "to": "LT4",
+   "at": "2026-12-22T07:22:21Z"
+  },
+  {
+   "name": "DarkPrim9715",
+   "gamemode": "Sword",
+   "from": null,
+   "to": "LT4",
+   "at": "2026-12-22T07:21:27Z"
+  },
   {
    "name": "SweetCatPookie",
    "gamemode": "Diamond Pot",
@@ -402,20 +426,6 @@
    "from": null,
    "to": "LT4",
    "at": "2026-12-20T19:34:03Z"
-  },
-  {
-   "name": "AZIBGAMINGYT",
-   "gamemode": "Sword",
-   "from": null,
-   "to": "LT4",
-   "at": "2026-12-20T19:33:36Z"
-  },
-  {
-   "name": "MIDKNIGHT8227",
-   "gamemode": "Axe",
-   "from": null,
-   "to": "HT4",
-   "at": "2026-12-20T17:58:36Z"
   }
  ]
 }
