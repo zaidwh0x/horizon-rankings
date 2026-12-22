@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:01:28Z",
+ "generated_at": "2026-12-22T05:05:09Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -211,29 +211,29 @@
   },
   {
    "rank": 8,
+   "name": "DaiviK2376",
+   "points": 18,
+   "best": "LT3",
+   "tiers": {
+    "Axe": "HT4",
+    "Diamond Pot": "LT3",
+    "Netherite Pot": "HT4",
+    "Sword": "LT3"
+   }
+  },
+  {
+   "rank": 9,
    "name": "SweetCatPookie",
-   "points": 17,
+   "points": 18,
    "best": "HT4",
    "tiers": {
     "Axe": "HT4",
-    "Diamond Pot": "LT4",
+    "Diamond Pot": "HT4",
     "Netherite Pot": "LT4",
     "Sword": "LT4",
     "UHC": "HT4"
    },
    "skin_url": "https://raw.githubusercontent.com/zaidwh0x/horizon-rankings/main/skins/1574501208587239484_1553724066739912815.png"
-  },
-  {
-   "rank": 9,
-   "name": "DaiviK2376",
-   "points": 16,
-   "best": "LT3",
-   "tiers": {
-    "Axe": "HT4",
-    "Diamond Pot": "LT4",
-    "Netherite Pot": "HT4",
-    "Sword": "LT3"
-   }
   },
   {
    "rank": 10,
@@ -312,6 +312,20 @@
   }
  ],
  "recent": [
+  {
+   "name": "SweetCatPookie",
+   "gamemode": "Diamond Pot",
+   "from": "LT4",
+   "to": "HT4",
+   "at": "2026-12-22T05:00:46Z"
+  },
+  {
+   "name": "DaiviK2376",
+   "gamemode": "Diamond Pot",
+   "from": "LT4",
+   "to": "LT3",
+   "at": "2026-12-22T05:00:27Z"
+  },
   {
    "name": "DaiviK2376",
    "gamemode": "Netherite Pot",
@@ -402,20 +416,6 @@
    "from": null,
    "to": "HT4",
    "at": "2026-12-20T17:58:36Z"
-  },
-  {
-   "name": "MIDKNIGHT8227",
-   "gamemode": "Axe",
-   "from": "LT3",
-   "to": null,
-   "at": "2026-12-20T17:57:30Z"
-  },
-  {
-   "name": "MIDKNIGHT8227",
-   "gamemode": "Netherite Pot",
-   "from": null,
-   "to": "LT3",
-   "at": "2026-12-20T17:55:35Z"
   }
  ]
 }
