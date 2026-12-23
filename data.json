@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:52:45Z",
+ "generated_at": "2026-12-23T17:47:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -277,10 +277,10 @@
   {
    "rank": 13,
    "name": "DarkPrim9715",
-   "points": 6,
-   "best": "LT4",
+   "points": 7,
+   "best": "HT4",
    "tiers": {
-    "Axe": "LT4",
+    "Axe": "HT4",
     "Sword": "LT4"
    }
   },
@@ -342,6 +342,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "DarkPrim9715",
+   "gamemode": "Axe",
+   "from": "LT4",
+   "to": "HT4",
+   "at": "2026-12-23T17:43:53Z"
+  },
   {
    "name": "SasukeUlciha",
    "gamemode": "Sword",
@@ -439,13 +446,6 @@
    "from": "HT4",
    "to": null,
    "at": "2026-12-21T04:07:46Z"
-  },
-  {
-   "name": "Dager gamer1",
-   "gamemode": "SMP",
-   "from": "LT4",
-   "to": null,
-   "at": "2026-12-21T04:07:16Z"
   }
  ]
 }
