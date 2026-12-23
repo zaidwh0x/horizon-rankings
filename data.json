@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:00:09Z",
+ "generated_at": "2026-12-23T03:35:09Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -263,11 +263,12 @@
   {
    "rank": 12,
    "name": "ZaidWh0",
-   "points": 9,
+   "points": 10,
    "best": "LT3",
    "tiers": {
     "Axe": "LT5",
     "Diamond Pot": "LT5",
+    "Netherite Pot": "LT5",
     "SMP": "LT5",
     "Sword": "LT3",
     "UHC": "LT5"
@@ -331,6 +332,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "ZaidWh0",
+   "gamemode": "Netherite Pot",
+   "from": null,
+   "to": "LT5",
+   "at": "2026-12-23T03:34:48Z"
+  },
   {
    "name": "Fre1zee",
    "gamemode": "Sword",
@@ -428,13 +436,6 @@
    "from": null,
    "to": "HT4",
    "at": "2026-12-20T20:30:49Z"
-  },
-  {
-   "name": "ZaidWh0",
-   "gamemode": "Sword",
-   "from": "LT5",
-   "to": "LT3",
-   "at": "2026-12-20T20:28:05Z"
   }
  ]
 }
