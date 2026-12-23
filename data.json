@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:35:09Z",
+ "generated_at": "2026-12-23T10:57:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -198,11 +198,11 @@
   {
    "rank": 7,
    "name": "AZIBGAMINGYT",
-   "points": 20,
+   "points": 21,
    "best": "LT3",
    "tiers": {
     "Axe": "LT4",
-    "Crystal": "HT4",
+    "Crystal": "LT3",
     "Mace": "LT3",
     "SMP": "HT5",
     "Sword": "LT4",
@@ -333,6 +333,13 @@
  ],
  "recent": [
   {
+   "name": "AZIBGAMINGYT",
+   "gamemode": "Crystal",
+   "from": "HT4",
+   "to": "LT3",
+   "at": "2026-12-23T10:55:54Z"
+  },
+  {
    "name": "ZaidWh0",
    "gamemode": "Netherite Pot",
    "from": null,
@@ -429,13 +436,6 @@
    "from": null,
    "to": "HT4",
    "at": "2026-12-20T20:46:51Z"
-  },
-  {
-   "name": "ITZANKIT3635",
-   "gamemode": "UHC",
-   "from": null,
-   "to": "HT4",
-   "at": "2026-12-20T20:30:49Z"
   }
  ]
 }
