@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:51:40Z",
+ "generated_at": "2026-12-24T13:07:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -251,6 +251,17 @@
   },
   {
    "rank": 11,
+   "name": "SasukeUlciha",
+   "points": 15,
+   "best": "LT3",
+   "tiers": {
+    "Axe": "LT3",
+    "Crystal": "LT3",
+    "Sword": "LT3"
+   }
+  },
+  {
+   "rank": 12,
    "name": "ITZANKIT3635",
    "points": 13,
    "best": "LT3",
@@ -261,7 +272,7 @@
    }
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "ZaidWh0",
    "points": 10,
    "best": "LT3",
@@ -272,16 +283,6 @@
     "SMP": "LT5",
     "Sword": "LT3",
     "UHC": "LT5"
-   }
-  },
-  {
-   "rank": 13,
-   "name": "SasukeUlciha",
-   "points": 10,
-   "best": "LT3",
-   "tiers": {
-    "Axe": "LT3",
-    "Sword": "LT3"
    }
   },
   {
@@ -353,6 +354,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "SasukeUlciha",
+   "gamemode": "Crystal",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-24T13:03:50Z"
+  },
   {
    "name": "HeroGamer1095",
    "gamemode": "Axe",
@@ -450,13 +458,6 @@
    "from": null,
    "to": "LT4",
    "at": "2026-12-22T07:21:27Z"
-  },
-  {
-   "name": "SweetCatPookie",
-   "gamemode": "Diamond Pot",
-   "from": "LT4",
-   "to": "HT4",
-   "at": "2026-12-22T05:00:46Z"
   }
  ]
 }
