@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:27:45Z",
+ "generated_at": "2026-12-24T11:57:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -276,6 +276,16 @@
   },
   {
    "rank": 13,
+   "name": "SasukeUlciha",
+   "points": 10,
+   "best": "LT3",
+   "tiers": {
+    "Axe": "LT3",
+    "Sword": "LT3"
+   }
+  },
+  {
+   "rank": 14,
    "name": "DarkPrim9715",
    "points": 7,
    "best": "HT4",
@@ -285,7 +295,7 @@
    }
   },
   {
-   "rank": 14,
+   "rank": 15,
    "name": "Fre1zee",
    "points": 7,
    "best": "LT4",
@@ -293,15 +303,6 @@
     "Mace": "HT5",
     "Sword": "LT4",
     "UHC": "HT5"
-   }
-  },
-  {
-   "rank": 15,
-   "name": "SasukeUlciha",
-   "points": 5,
-   "best": "LT3",
-   "tiers": {
-    "Sword": "LT3"
    }
   },
   {
@@ -352,6 +353,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "SasukeUlciha",
+   "gamemode": "Axe",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-24T11:54:16Z"
+  },
   {
    "name": "Fre1zee",
    "gamemode": "Sword",
@@ -449,13 +457,6 @@
    "from": "LT4",
    "to": "LT3",
    "at": "2026-12-22T05:00:27Z"
-  },
-  {
-   "name": "DaiviK2376",
-   "gamemode": "Netherite Pot",
-   "from": null,
-   "to": "HT4",
-   "at": "2026-12-21T07:58:03Z"
   }
  ]
 }
