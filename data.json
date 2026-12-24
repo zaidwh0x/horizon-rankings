@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:17:45Z",
+ "generated_at": "2026-12-24T09:27:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -287,11 +287,11 @@
   {
    "rank": 14,
    "name": "Fre1zee",
-   "points": 6,
-   "best": "HT5",
+   "points": 7,
+   "best": "LT4",
    "tiers": {
     "Mace": "HT5",
-    "Sword": "HT5",
+    "Sword": "LT4",
     "UHC": "HT5"
    }
   },
@@ -352,6 +352,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "Fre1zee",
+   "gamemode": "Sword",
+   "from": "HT5",
+   "to": "LT4",
+   "at": "2026-12-24T09:25:57Z"
+  },
   {
    "name": "Fre1zee",
    "gamemode": "UHC",
@@ -449,13 +456,6 @@
    "from": null,
    "to": "HT4",
    "at": "2026-12-21T07:58:03Z"
-  },
-  {
-   "name": "DaiviK2376",
-   "gamemode": "Diamond Pot",
-   "from": null,
-   "to": "LT4",
-   "at": "2026-12-21T07:36:03Z"
   }
  ]
 }
