@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:47:45Z",
+ "generated_at": "2026-12-24T01:17:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -238,14 +238,14 @@
   {
    "rank": 10,
    "name": "sendourah",
-   "points": 16,
-   "best": "LT4",
+   "points": 17,
+   "best": "HT4",
    "tiers": {
     "Axe": "LT4",
     "Crystal": "HT5",
     "Diamond Pot": "LT4",
     "Netherite Pot": "HT5",
-    "Sword": "LT4",
+    "Sword": "HT4",
     "UHC": "LT4"
    }
   },
@@ -343,6 +343,13 @@
  ],
  "recent": [
   {
+   "name": "sendourah",
+   "gamemode": "Sword",
+   "from": "LT4",
+   "to": "HT4",
+   "at": "2026-12-24T01:14:26Z"
+  },
+  {
    "name": "DarkPrim9715",
    "gamemode": "Axe",
    "from": "LT4",
@@ -439,13 +446,6 @@
    "from": null,
    "to": "HT5",
    "at": "2026-12-21T05:27:50Z"
-  },
-  {
-   "name": "Dager gamer1",
-   "gamemode": "Diamond Pot",
-   "from": "HT4",
-   "to": null,
-   "at": "2026-12-21T04:07:46Z"
   }
  ]
 }
