@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:32:45Z",
+ "generated_at": "2026-12-24T17:12:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -273,6 +273,19 @@
   },
   {
    "rank": 13,
+   "name": "Fre1zee",
+   "points": 12,
+   "best": "LT4",
+   "tiers": {
+    "Axe": "HT5",
+    "Crystal": "LT4",
+    "Mace": "HT5",
+    "Sword": "LT4",
+    "UHC": "HT5"
+   }
+  },
+  {
+   "rank": 14,
    "name": "ZaidWh0",
    "points": 10,
    "best": "LT3",
@@ -283,18 +296,6 @@
     "SMP": "LT5",
     "Sword": "LT3",
     "UHC": "LT5"
-   }
-  },
-  {
-   "rank": 14,
-   "name": "Fre1zee",
-   "points": 10,
-   "best": "LT4",
-   "tiers": {
-    "Crystal": "LT4",
-    "Mace": "HT5",
-    "Sword": "LT4",
-    "UHC": "HT5"
    }
   },
   {
@@ -355,6 +356,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "Fre1zee",
+   "gamemode": "Axe",
+   "from": null,
+   "to": "HT5",
+   "at": "2026-12-24T17:10:30Z"
+  },
   {
    "name": "Fre1zee",
    "gamemode": "Crystal",
@@ -452,13 +460,6 @@
    "from": null,
    "to": "HT5",
    "at": "2026-12-22T16:56:02Z"
-  },
-  {
-   "name": "DarkPrim9715",
-   "gamemode": "Axe",
-   "from": null,
-   "to": "LT4",
-   "at": "2026-12-22T07:22:21Z"
   }
  ]
 }
