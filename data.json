@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:17:45Z",
+ "generated_at": "2026-12-24T08:27:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -314,6 +314,15 @@
   },
   {
    "rank": 17,
+   "name": "REYAN2482",
+   "points": 4,
+   "best": "HT4",
+   "tiers": {
+    "Crystal": "HT4"
+   }
+  },
+  {
+   "rank": 18,
    "name": "Fre1zee",
    "points": 4,
    "best": "HT5",
@@ -323,7 +332,7 @@
    }
   },
   {
-   "rank": 18,
+   "rank": 19,
    "name": "Galaxyhunter962",
    "points": 2,
    "best": "HT5",
@@ -332,7 +341,7 @@
    }
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "harpyeagleMc",
    "points": 1,
    "best": "LT5",
@@ -342,6 +351,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "REYAN2482",
+   "gamemode": "Crystal",
+   "from": null,
+   "to": "HT4",
+   "at": "2026-12-24T08:23:41Z"
+  },
   {
    "name": "sendourah",
    "gamemode": "Sword",
@@ -439,13 +455,6 @@
    "from": null,
    "to": "HT4",
    "at": "2026-12-21T07:06:59Z"
-  },
-  {
-   "name": "Galaxyhunter962",
-   "gamemode": "Sword",
-   "from": null,
-   "to": "HT5",
-   "at": "2026-12-21T05:27:50Z"
   }
  ]
 }
