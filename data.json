@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:52:45Z",
+ "generated_at": "2026-12-25T16:07:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -152,6 +152,20 @@
   },
   {
    "rank": 4,
+   "name": "DaiviK2376",
+   "points": 26,
+   "best": "LT3",
+   "tiers": {
+    "Axe": "HT4",
+    "Diamond Pot": "LT3",
+    "Netherite Pot": "HT4",
+    "SMP": "LT3",
+    "Sword": "LT3",
+    "UHC": "LT4"
+   }
+  },
+  {
+   "rank": 5,
    "name": "TGR_DEVIL555",
    "points": 25,
    "best": "HT4",
@@ -167,7 +181,7 @@
    }
   },
   {
-   "rank": 5,
+   "rank": 6,
    "name": "ff pro ry",
    "points": 22,
    "best": "HT4",
@@ -182,7 +196,7 @@
    }
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "Dager gamer1",
    "points": 22,
    "best": "HT4",
@@ -193,19 +207,6 @@
     "Netherite Pot": "LT4",
     "Sword": "HT4",
     "UHC": "HT4"
-   }
-  },
-  {
-   "rank": 7,
-   "name": "DaiviK2376",
-   "points": 21,
-   "best": "LT3",
-   "tiers": {
-    "Axe": "HT4",
-    "Diamond Pot": "LT3",
-    "Netherite Pot": "HT4",
-    "Sword": "LT3",
-    "UHC": "LT4"
    }
   },
   {
@@ -360,6 +361,13 @@
  "recent": [
   {
    "name": "DaiviK2376",
+   "gamemode": "SMP",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-25T16:07:35Z"
+  },
+  {
+   "name": "DaiviK2376",
    "gamemode": "UHC",
    "from": null,
    "to": "LT4",
@@ -455,13 +463,6 @@
    "from": null,
    "to": "LT3",
    "at": "2026-12-24T13:03:50Z"
-  },
-  {
-   "name": "HeroGamer1095",
-   "gamemode": "Axe",
-   "from": "LT3",
-   "to": "HT3",
-   "at": "2026-12-24T12:51:30Z"
   }
  ]
 }
