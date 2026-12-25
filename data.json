@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:52:45Z",
+ "generated_at": "2026-12-25T14:57:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -252,11 +252,11 @@
   {
    "rank": 11,
    "name": "SasukeUlciha",
-   "points": 14,
+   "points": 15,
    "best": "LT3",
    "tiers": {
     "Axe": "LT3",
-    "Crystal": "HT4",
+    "Crystal": "LT3",
     "Sword": "LT3"
    }
   },
@@ -359,6 +359,27 @@
   {
    "name": "SasukeUlciha",
    "gamemode": "Crystal",
+   "from": "LT5",
+   "to": "LT3",
+   "at": "2026-12-25T14:57:35Z"
+  },
+  {
+   "name": "SasukeUlciha",
+   "gamemode": "Crystal",
+   "from": "LT3",
+   "to": "LT5",
+   "at": "2026-12-25T14:56:39Z"
+  },
+  {
+   "name": "SasukeUlciha",
+   "gamemode": "Crystal",
+   "from": "HT4",
+   "to": "LT3",
+   "at": "2026-12-25T14:55:19Z"
+  },
+  {
+   "name": "SasukeUlciha",
+   "gamemode": "Crystal",
    "from": "LT3",
    "to": "HT4",
    "at": "2026-12-25T14:51:12Z"
@@ -439,27 +460,6 @@
    "from": null,
    "to": "HT5",
    "at": "2026-12-24T09:13:57Z"
-  },
-  {
-   "name": "REYAN2482",
-   "gamemode": "Crystal",
-   "from": null,
-   "to": "HT4",
-   "at": "2026-12-24T08:23:41Z"
-  },
-  {
-   "name": "sendourah",
-   "gamemode": "Sword",
-   "from": "LT4",
-   "to": "HT4",
-   "at": "2026-12-24T01:14:26Z"
-  },
-  {
-   "name": "DarkPrim9715",
-   "gamemode": "Axe",
-   "from": "LT4",
-   "to": "HT4",
-   "at": "2026-12-23T17:43:53Z"
   }
  ]
 }
