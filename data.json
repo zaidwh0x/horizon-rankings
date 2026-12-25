@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:02:45Z",
+ "generated_at": "2026-12-25T14:52:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -252,11 +252,11 @@
   {
    "rank": 11,
    "name": "SasukeUlciha",
-   "points": 15,
+   "points": 14,
    "best": "LT3",
    "tiers": {
     "Axe": "LT3",
-    "Crystal": "LT3",
+    "Crystal": "HT4",
     "Sword": "LT3"
    }
   },
@@ -357,6 +357,13 @@
  ],
  "recent": [
   {
+   "name": "SasukeUlciha",
+   "gamemode": "Crystal",
+   "from": "LT3",
+   "to": "HT4",
+   "at": "2026-12-25T14:51:12Z"
+  },
+  {
    "name": "TGR_DEVIL555",
    "gamemode": "Mace",
    "from": "LT4",
@@ -453,13 +460,6 @@
    "from": "LT4",
    "to": "HT4",
    "at": "2026-12-23T17:43:53Z"
-  },
-  {
-   "name": "SasukeUlciha",
-   "gamemode": "Sword",
-   "from": null,
-   "to": "LT3",
-   "at": "2026-12-23T14:48:14Z"
   }
  ]
 }
