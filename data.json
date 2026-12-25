@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:02:45Z",
+ "generated_at": "2026-12-25T15:32:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -211,6 +211,18 @@
   },
   {
    "rank": 8,
+   "name": "SasukeUlciha",
+   "points": 20,
+   "best": "LT3",
+   "tiers": {
+    "Axe": "LT3",
+    "Crystal": "LT3",
+    "Sword": "LT3",
+    "UHC": "LT3"
+   }
+  },
+  {
+   "rank": 9,
    "name": "DaiviK2376",
    "points": 18,
    "best": "LT3",
@@ -222,7 +234,7 @@
    }
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "SweetCatPookie",
    "points": 18,
    "best": "HT4",
@@ -236,7 +248,7 @@
    "skin_url": "https://raw.githubusercontent.com/zaidwh0x/horizon-rankings/main/skins/1574501208587239484_1553724066739912815.png"
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "sendourah",
    "points": 17,
    "best": "HT4",
@@ -247,17 +259,6 @@
     "Netherite Pot": "HT5",
     "Sword": "HT4",
     "UHC": "LT4"
-   }
-  },
-  {
-   "rank": 11,
-   "name": "SasukeUlciha",
-   "points": 15,
-   "best": "LT3",
-   "tiers": {
-    "Axe": "LT3",
-    "Crystal": "LT3",
-    "Sword": "LT3"
    }
   },
   {
@@ -357,6 +358,13 @@
  ],
  "recent": [
   {
+   "name": "SasukeUlciha",
+   "gamemode": "UHC",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-25T15:29:33Z"
+  },
+  {
    "name": "harpyeagleMc",
    "gamemode": "Mace",
    "from": "LT5",
@@ -453,13 +461,6 @@
    "from": null,
    "to": "LT3",
    "at": "2026-12-24T11:54:16Z"
-  },
-  {
-   "name": "Fre1zee",
-   "gamemode": "Sword",
-   "from": "HT5",
-   "to": "LT4",
-   "at": "2026-12-24T09:25:57Z"
   }
  ]
 }
