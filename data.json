@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:57:45Z",
+ "generated_at": "2026-12-25T15:02:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -310,6 +310,15 @@
   },
   {
    "rank": 16,
+   "name": "harpyeagleMc",
+   "points": 4,
+   "best": "HT4",
+   "tiers": {
+    "Mace": "HT4"
+   }
+  },
+  {
+   "rank": 17,
    "name": "HeroGamer1096",
    "points": 4,
    "best": "HT4",
@@ -319,7 +328,7 @@
    "skin_url": "https://raw.githubusercontent.com/zaidwh0x/horizon-rankings/main/skins/1574501208587239484_1575587212295147553.png"
   },
   {
-   "rank": 17,
+   "rank": 18,
    "name": "PrinceErmineMC",
    "points": 4,
    "best": "HT4",
@@ -328,7 +337,7 @@
    }
   },
   {
-   "rank": 18,
+   "rank": 19,
    "name": "REYAN2482",
    "points": 4,
    "best": "HT4",
@@ -337,25 +346,23 @@
    }
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "Galaxyhunter962",
    "points": 2,
    "best": "HT5",
    "tiers": {
     "Sword": "HT5"
    }
-  },
-  {
-   "rank": 20,
-   "name": "harpyeagleMc",
-   "points": 1,
-   "best": "LT5",
-   "tiers": {
-    "Mace": "LT5"
-   }
   }
  ],
  "recent": [
+  {
+   "name": "harpyeagleMc",
+   "gamemode": "Mace",
+   "from": "LT5",
+   "to": "HT4",
+   "at": "2026-12-25T14:59:50Z"
+  },
   {
    "name": "SasukeUlciha",
    "gamemode": "Crystal",
@@ -453,13 +460,6 @@
    "from": "HT5",
    "to": "LT4",
    "at": "2026-12-24T09:25:57Z"
-  },
-  {
-   "name": "Fre1zee",
-   "gamemode": "UHC",
-   "from": null,
-   "to": "HT5",
-   "at": "2026-12-24T09:13:57Z"
   }
  ]
 }
