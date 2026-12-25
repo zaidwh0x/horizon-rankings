@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:32:45Z",
+ "generated_at": "2026-12-25T15:52:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -197,6 +197,19 @@
   },
   {
    "rank": 7,
+   "name": "DaiviK2376",
+   "points": 21,
+   "best": "LT3",
+   "tiers": {
+    "Axe": "HT4",
+    "Diamond Pot": "LT3",
+    "Netherite Pot": "HT4",
+    "Sword": "LT3",
+    "UHC": "LT4"
+   }
+  },
+  {
+   "rank": 8,
    "name": "AZIBGAMINGYT",
    "points": 20,
    "best": "LT3",
@@ -210,7 +223,7 @@
    }
   },
   {
-   "rank": 8,
+   "rank": 9,
    "name": "SasukeUlciha",
    "points": 20,
    "best": "LT3",
@@ -219,18 +232,6 @@
     "Crystal": "LT3",
     "Sword": "LT3",
     "UHC": "LT3"
-   }
-  },
-  {
-   "rank": 9,
-   "name": "DaiviK2376",
-   "points": 18,
-   "best": "LT3",
-   "tiers": {
-    "Axe": "HT4",
-    "Diamond Pot": "LT3",
-    "Netherite Pot": "HT4",
-    "Sword": "LT3"
    }
   },
   {
@@ -358,6 +359,13 @@
  ],
  "recent": [
   {
+   "name": "DaiviK2376",
+   "gamemode": "UHC",
+   "from": null,
+   "to": "LT4",
+   "at": "2026-12-25T15:52:33Z"
+  },
+  {
    "name": "SasukeUlciha",
    "gamemode": "UHC",
    "from": null,
@@ -454,13 +462,6 @@
    "from": "LT3",
    "to": "HT3",
    "at": "2026-12-24T12:51:30Z"
-  },
-  {
-   "name": "SasukeUlciha",
-   "gamemode": "Axe",
-   "from": null,
-   "to": "LT3",
-   "at": "2026-12-24T11:54:16Z"
   }
  ]
 }
