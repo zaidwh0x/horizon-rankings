@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:54:07Z",
+ "generated_at": "2026-12-25T13:02:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -153,13 +153,13 @@
   {
    "rank": 4,
    "name": "TGR_DEVIL555",
-   "points": 24,
-   "best": "LT4",
+   "points": 25,
+   "best": "HT4",
    "tiers": {
     "Axe": "LT4",
     "Crystal": "LT4",
     "Diamond Pot": "LT4",
-    "Mace": "LT4",
+    "Mace": "HT4",
     "Netherite Pot": "LT4",
     "SMP": "LT4",
     "Sword": "LT4",
@@ -357,6 +357,13 @@
  ],
  "recent": [
   {
+   "name": "TGR_DEVIL555",
+   "gamemode": "Mace",
+   "from": "LT4",
+   "to": "HT4",
+   "at": "2026-12-25T12:58:13Z"
+  },
+  {
    "name": "HeroGamer1095",
    "gamemode": "Mace",
    "from": "LT4",
@@ -453,13 +460,6 @@
    "from": null,
    "to": "LT3",
    "at": "2026-12-23T14:48:14Z"
-  },
-  {
-   "name": "Fre1zee",
-   "gamemode": "Mace",
-   "from": null,
-   "to": "HT5",
-   "at": "2026-12-23T11:50:44Z"
   }
  ]
 }
