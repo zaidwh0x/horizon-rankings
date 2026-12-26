@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:01:54Z",
+ "generated_at": "2026-12-26T16:06:48Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -182,6 +182,19 @@
   },
   {
    "rank": 6,
+   "name": "Piyushplayzz888",
+   "points": 24,
+   "best": "LT3",
+   "tiers": {
+    "Diamond Pot": "LT3",
+    "Netherite Pot": "HT4",
+    "SMP": "LT3",
+    "Sword": "LT3",
+    "UHC": "LT3"
+   }
+  },
+  {
+   "rank": 7,
    "name": "Dager gamer1",
    "points": 23,
    "best": "HT4",
@@ -196,7 +209,7 @@
    }
   },
   {
-   "rank": 7,
+   "rank": 8,
    "name": "ff pro ry",
    "points": 22,
    "best": "HT4",
@@ -211,7 +224,7 @@
    }
   },
   {
-   "rank": 8,
+   "rank": 9,
    "name": "AZIBGAMINGYT",
    "points": 20,
    "best": "LT3",
@@ -225,7 +238,7 @@
    }
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "SasukeUlciha",
    "points": 20,
    "best": "LT3",
@@ -237,7 +250,7 @@
    }
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "SweetCatPookie",
    "points": 18,
    "best": "HT4",
@@ -251,7 +264,7 @@
    "skin_url": "https://raw.githubusercontent.com/zaidwh0x/horizon-rankings/main/skins/1574501208587239484_1553724066739912815.png"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "sendourah",
    "points": 17,
    "best": "HT4",
@@ -265,7 +278,7 @@
    }
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "ITZANKIT3635",
    "points": 13,
    "best": "LT3",
@@ -276,7 +289,7 @@
    }
   },
   {
-   "rank": 13,
+   "rank": 14,
    "name": "Fre1zee",
    "points": 12,
    "best": "LT4",
@@ -289,7 +302,7 @@
    }
   },
   {
-   "rank": 14,
+   "rank": 15,
    "name": "ZaidWh0",
    "points": 10,
    "best": "LT3",
@@ -303,22 +316,13 @@
    }
   },
   {
-   "rank": 15,
+   "rank": 16,
    "name": "DarkPrim9715",
    "points": 7,
    "best": "HT4",
    "tiers": {
     "Axe": "HT4",
     "Sword": "LT4"
-   }
-  },
-  {
-   "rank": 16,
-   "name": "Piyushplayzz888",
-   "points": 5,
-   "best": "LT3",
-   "tiers": {
-    "Sword": "LT3"
    }
   },
   {
@@ -378,6 +382,41 @@
   }
  ],
  "recent": [
+  {
+   "name": "Piyushplayzz888",
+   "gamemode": "Diamond Pot",
+   "from": "HT4",
+   "to": "LT3",
+   "at": "2026-12-26T16:04:13Z"
+  },
+  {
+   "name": "Piyushplayzz888",
+   "gamemode": "SMP",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-26T16:03:51Z"
+  },
+  {
+   "name": "Piyushplayzz888",
+   "gamemode": "Diamond Pot",
+   "from": null,
+   "to": "HT4",
+   "at": "2026-12-26T16:02:38Z"
+  },
+  {
+   "name": "Piyushplayzz888",
+   "gamemode": "Netherite Pot",
+   "from": null,
+   "to": "HT4",
+   "at": "2026-12-26T16:02:20Z"
+  },
+  {
+   "name": "Piyushplayzz888",
+   "gamemode": "UHC",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-26T16:02:03Z"
+  },
   {
    "name": "Piyushplayzz888",
    "gamemode": "Sword",
@@ -447,41 +486,6 @@
    "from": "LT5",
    "to": "HT4",
    "at": "2026-12-25T14:59:50Z"
-  },
-  {
-   "name": "SasukeUlciha",
-   "gamemode": "Crystal",
-   "from": "LT5",
-   "to": "LT3",
-   "at": "2026-12-25T14:57:35Z"
-  },
-  {
-   "name": "SasukeUlciha",
-   "gamemode": "Crystal",
-   "from": "LT3",
-   "to": "LT5",
-   "at": "2026-12-25T14:56:39Z"
-  },
-  {
-   "name": "SasukeUlciha",
-   "gamemode": "Crystal",
-   "from": "HT4",
-   "to": "LT3",
-   "at": "2026-12-25T14:55:19Z"
-  },
-  {
-   "name": "SasukeUlciha",
-   "gamemode": "Crystal",
-   "from": "LT3",
-   "to": "HT4",
-   "at": "2026-12-25T14:51:12Z"
-  },
-  {
-   "name": "TGR_DEVIL555",
-   "gamemode": "Mace",
-   "from": "LT4",
-   "to": "HT4",
-   "at": "2026-12-25T12:58:13Z"
   }
  ]
 }
