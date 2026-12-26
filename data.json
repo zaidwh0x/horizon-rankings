@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:07:45Z",
+ "generated_at": "2026-12-26T08:42:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -183,10 +183,10 @@
   {
    "rank": 6,
    "name": "Dager gamer1",
-   "points": 25,
+   "points": 23,
    "best": "HT4",
    "tiers": {
-    "Axe": "HT4",
+    "Axe": "HT5",
     "Crystal": "LT4",
     "Diamond Pot": "LT4",
     "Mace": "HT4",
@@ -371,6 +371,13 @@
  "recent": [
   {
    "name": "Dager gamer1",
+   "gamemode": "Axe",
+   "from": "HT4",
+   "to": "HT5",
+   "at": "2026-12-26T08:42:19Z"
+  },
+  {
+   "name": "Dager gamer1",
    "gamemode": "Diamond Pot",
    "from": null,
    "to": "LT4",
@@ -466,13 +473,6 @@
    "from": "LT3",
    "to": null,
    "at": "2026-12-24T18:51:34Z"
-  },
-  {
-   "name": "Fre1zee",
-   "gamemode": "Axe",
-   "from": null,
-   "to": "HT5",
-   "at": "2026-12-24T17:10:30Z"
   }
  ]
 }
