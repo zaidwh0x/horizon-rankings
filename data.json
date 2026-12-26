@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:06:48Z",
+ "generated_at": "2026-12-26T16:26:54Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -122,6 +122,20 @@
   },
   {
    "rank": 2,
+   "name": "SasukeUlciha",
+   "points": 30,
+   "best": "LT3",
+   "tiers": {
+    "Axe": "LT3",
+    "Crystal": "LT3",
+    "Diamond Pot": "LT3",
+    "SMP": "LT3",
+    "Sword": "LT3",
+    "UHC": "LT3"
+   }
+  },
+  {
+   "rank": 3,
    "name": "MIDKNIGHT8227",
    "points": 27,
    "best": "LT3",
@@ -135,7 +149,7 @@
    }
   },
   {
-   "rank": 3,
+   "rank": 4,
    "name": "WALLIIBABA",
    "points": 27,
    "best": "HT4",
@@ -151,7 +165,7 @@
    }
   },
   {
-   "rank": 4,
+   "rank": 5,
    "name": "DaiviK2376",
    "points": 26,
    "best": "LT3",
@@ -165,7 +179,7 @@
    }
   },
   {
-   "rank": 5,
+   "rank": 6,
    "name": "TGR_DEVIL555",
    "points": 25,
    "best": "HT4",
@@ -181,7 +195,7 @@
    }
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "Piyushplayzz888",
    "points": 24,
    "best": "LT3",
@@ -194,7 +208,7 @@
    }
   },
   {
-   "rank": 7,
+   "rank": 8,
    "name": "Dager gamer1",
    "points": 23,
    "best": "HT4",
@@ -209,7 +223,7 @@
    }
   },
   {
-   "rank": 8,
+   "rank": 9,
    "name": "ff pro ry",
    "points": 22,
    "best": "HT4",
@@ -224,7 +238,7 @@
    }
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "AZIBGAMINGYT",
    "points": 20,
    "best": "LT3",
@@ -235,18 +249,6 @@
     "SMP": "HT5",
     "Sword": "LT4",
     "UHC": "LT4"
-   }
-  },
-  {
-   "rank": 10,
-   "name": "SasukeUlciha",
-   "points": 20,
-   "best": "LT3",
-   "tiers": {
-    "Axe": "LT3",
-    "Crystal": "LT3",
-    "Sword": "LT3",
-    "UHC": "LT3"
    }
   },
   {
@@ -383,6 +385,20 @@
  ],
  "recent": [
   {
+   "name": "SasukeUlciha",
+   "gamemode": "SMP",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-26T16:23:23Z"
+  },
+  {
+   "name": "SasukeUlciha",
+   "gamemode": "Diamond Pot",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-26T16:22:34Z"
+  },
+  {
    "name": "Piyushplayzz888",
    "gamemode": "Diamond Pot",
    "from": "HT4",
@@ -472,20 +488,6 @@
    "from": null,
    "to": "LT4",
    "at": "2026-12-25T15:52:33Z"
-  },
-  {
-   "name": "SasukeUlciha",
-   "gamemode": "UHC",
-   "from": null,
-   "to": "LT3",
-   "at": "2026-12-25T15:29:33Z"
-  },
-  {
-   "name": "harpyeagleMc",
-   "gamemode": "Mace",
-   "from": "LT5",
-   "to": "HT4",
-   "at": "2026-12-25T14:59:50Z"
   }
  ]
 }
