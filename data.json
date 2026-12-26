@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:46:54Z",
+ "generated_at": "2026-12-26T16:51:54Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -123,7 +123,7 @@
   {
    "rank": 2,
    "name": "MIDKNIGHT8227",
-   "points": 30,
+   "points": 35,
    "best": "LT3",
    "tiers": {
     "Axe": "HT4",
@@ -131,6 +131,7 @@
     "Diamond Pot": "LT3",
     "Mace": "HT4",
     "Netherite Pot": "LT3",
+    "SMP": "LT3",
     "Sword": "LT3",
     "UHC": "HT4"
    }
@@ -387,6 +388,13 @@
  "recent": [
   {
    "name": "MIDKNIGHT8227",
+   "gamemode": "SMP",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-26T16:49:11Z"
+  },
+  {
+   "name": "MIDKNIGHT8227",
    "gamemode": "Crystal",
    "from": null,
    "to": "LT4",
@@ -482,13 +490,6 @@
    "from": null,
    "to": "LT4",
    "at": "2026-12-26T03:22:41Z"
-  },
-  {
-   "name": "DaiviK2376",
-   "gamemode": "SMP",
-   "from": null,
-   "to": "LT3",
-   "at": "2026-12-25T16:07:35Z"
   }
  ]
 }
