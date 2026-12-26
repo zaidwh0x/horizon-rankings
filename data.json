@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:07:45Z",
+ "generated_at": "2026-12-26T03:22:45Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -350,6 +350,15 @@
   },
   {
    "rank": 20,
+   "name": "FameyMC",
+   "points": 3,
+   "best": "LT4",
+   "tiers": {
+    "Mace": "LT4"
+   }
+  },
+  {
+   "rank": 21,
    "name": "Galaxyhunter962",
    "points": 2,
    "best": "HT5",
@@ -359,6 +368,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "FameyMC",
+   "gamemode": "Mace",
+   "from": null,
+   "to": "LT4",
+   "at": "2026-12-26T03:22:41Z"
+  },
   {
    "name": "DaiviK2376",
    "gamemode": "SMP",
@@ -456,13 +472,6 @@
    "from": null,
    "to": "LT4",
    "at": "2026-12-24T14:29:08Z"
-  },
-  {
-   "name": "SasukeUlciha",
-   "gamemode": "Crystal",
-   "from": null,
-   "to": "LT3",
-   "at": "2026-12-24T13:03:50Z"
   }
  ]
 }
