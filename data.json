@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T12:26:54Z",
+ "generated_at": "2026-12-27T12:46:54Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -211,21 +211,6 @@
   },
   {
    "rank": 8,
-   "name": "Dager gamer1",
-   "points": 23,
-   "best": "HT4",
-   "tiers": {
-    "Axe": "HT5",
-    "Crystal": "LT4",
-    "Diamond Pot": "LT4",
-    "Mace": "HT4",
-    "Netherite Pot": "LT4",
-    "Sword": "HT4",
-    "UHC": "HT4"
-   }
-  },
-  {
-   "rank": 9,
    "name": "ff pro ry",
    "points": 22,
    "best": "HT4",
@@ -237,6 +222,21 @@
     "Netherite Pot": "LT4",
     "Sword": "HT4",
     "UHC": "LT4"
+   }
+  },
+  {
+   "rank": 9,
+   "name": "Dager gamer1",
+   "points": 21,
+   "best": "HT4",
+   "tiers": {
+    "Axe": "HT5",
+    "Crystal": "LT5",
+    "Diamond Pot": "LT4",
+    "Mace": "HT4",
+    "Netherite Pot": "LT4",
+    "Sword": "HT4",
+    "UHC": "HT4"
    }
   },
   {
@@ -387,6 +387,13 @@
  ],
  "recent": [
   {
+   "name": "Dager gamer1",
+   "gamemode": "Crystal",
+   "from": "LT4",
+   "to": "LT5",
+   "at": "2026-12-27T12:46:37Z"
+  },
+  {
    "name": "TGR_DEVIL555",
    "gamemode": "Mace",
    "from": "HT4",
@@ -483,13 +490,6 @@
    "from": "HT4",
    "to": "HT5",
    "at": "2026-12-26T08:42:19Z"
-  },
-  {
-   "name": "Dager gamer1",
-   "gamemode": "Diamond Pot",
-   "from": null,
-   "to": "LT4",
-   "at": "2026-12-26T07:05:12Z"
   }
  ]
 }
