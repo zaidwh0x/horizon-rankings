@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:51:54Z",
+ "generated_at": "2026-12-27T12:26:54Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -168,6 +168,22 @@
   },
   {
    "rank": 5,
+   "name": "TGR_DEVIL555",
+   "points": 26,
+   "best": "LT3",
+   "tiers": {
+    "Axe": "LT4",
+    "Crystal": "LT4",
+    "Diamond Pot": "LT4",
+    "Mace": "LT3",
+    "Netherite Pot": "LT4",
+    "SMP": "LT4",
+    "Sword": "LT4",
+    "UHC": "LT4"
+   }
+  },
+  {
+   "rank": 6,
    "name": "DaiviK2376",
    "points": 26,
    "best": "LT3",
@@ -177,22 +193,6 @@
     "Netherite Pot": "HT4",
     "SMP": "LT3",
     "Sword": "LT3",
-    "UHC": "LT4"
-   }
-  },
-  {
-   "rank": 6,
-   "name": "TGR_DEVIL555",
-   "points": 25,
-   "best": "HT4",
-   "tiers": {
-    "Axe": "LT4",
-    "Crystal": "LT4",
-    "Diamond Pot": "LT4",
-    "Mace": "HT4",
-    "Netherite Pot": "LT4",
-    "SMP": "LT4",
-    "Sword": "LT4",
     "UHC": "LT4"
    }
   },
@@ -387,6 +387,13 @@
  ],
  "recent": [
   {
+   "name": "TGR_DEVIL555",
+   "gamemode": "Mace",
+   "from": "HT4",
+   "to": "LT3",
+   "at": "2026-12-27T12:22:41Z"
+  },
+  {
    "name": "MIDKNIGHT8227",
    "gamemode": "SMP",
    "from": null,
@@ -483,13 +490,6 @@
    "from": null,
    "to": "LT4",
    "at": "2026-12-26T07:05:12Z"
-  },
-  {
-   "name": "FameyMC",
-   "gamemode": "Mace",
-   "from": null,
-   "to": "LT4",
-   "at": "2026-12-26T03:22:41Z"
   }
  ]
 }
