@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:43:59Z",
+ "generated_at": "2026-12-29T14:03:59Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -243,6 +243,21 @@
   },
   {
    "rank": 10,
+   "name": "sendourah",
+   "points": 22,
+   "best": "HT4",
+   "tiers": {
+    "Axe": "LT4",
+    "Crystal": "HT5",
+    "Diamond Pot": "LT4",
+    "Netherite Pot": "LT4",
+    "SMP": "LT4",
+    "Sword": "HT4",
+    "UHC": "HT4"
+   }
+  },
+  {
+   "rank": 11,
    "name": "Fre1zee",
    "points": 21,
    "best": "HT4",
@@ -254,21 +269,6 @@
     "SMP": "HT5",
     "Sword": "LT4",
     "UHC": "HT5"
-   }
-  },
-  {
-   "rank": 11,
-   "name": "sendourah",
-   "points": 21,
-   "best": "HT4",
-   "tiers": {
-    "Axe": "LT4",
-    "Crystal": "HT5",
-    "Diamond Pot": "LT4",
-    "Netherite Pot": "LT4",
-    "SMP": "LT4",
-    "Sword": "LT4",
-    "UHC": "HT4"
    }
   },
   {
@@ -394,6 +394,13 @@
   {
    "name": "sendourah",
    "gamemode": "Sword",
+   "from": "LT4",
+   "to": "HT4",
+   "at": "2026-12-29T14:02:33Z"
+  },
+  {
+   "name": "sendourah",
+   "gamemode": "Sword",
    "from": "HT4",
    "to": "LT4",
    "at": "2026-12-29T13:41:31Z"
@@ -488,13 +495,6 @@
    "from": null,
    "to": "LT4",
    "at": "2026-12-29T09:47:57Z"
-  },
-  {
-   "name": "Fre1zee",
-   "gamemode": "Axe",
-   "from": "HT5",
-   "to": "HT4",
-   "at": "2026-12-29T09:32:42Z"
   }
  ]
 }
