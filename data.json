@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:03:59Z",
+ "generated_at": "2026-12-29T12:24:00Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -242,6 +242,21 @@
   },
   {
    "rank": 10,
+   "name": "sendourah",
+   "points": 22,
+   "best": "HT4",
+   "tiers": {
+    "Axe": "LT4",
+    "Crystal": "HT5",
+    "Diamond Pot": "LT4",
+    "Netherite Pot": "LT4",
+    "SMP": "LT4",
+    "Sword": "HT4",
+    "UHC": "HT4"
+   }
+  },
+  {
+   "rank": 11,
    "name": "Fre1zee",
    "points": 21,
    "best": "HT4",
@@ -256,7 +271,7 @@
    }
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "AZIBGAMINGYT",
    "points": 20,
    "best": "LT3",
@@ -270,7 +285,7 @@
    }
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "SweetCatPookie",
    "points": 18,
    "best": "HT4",
@@ -282,20 +297,6 @@
     "UHC": "HT4"
    },
    "skin_url": "https://raw.githubusercontent.com/zaidwh0x/horizon-rankings/main/skins/1574501208587239484_1553724066739912815.png"
-  },
-  {
-   "rank": 13,
-   "name": "sendourah",
-   "points": 17,
-   "best": "HT4",
-   "tiers": {
-    "Axe": "LT4",
-    "Crystal": "HT5",
-    "Diamond Pot": "LT4",
-    "Netherite Pot": "HT5",
-    "Sword": "HT4",
-    "UHC": "LT4"
-   }
   },
   {
    "rank": 14,
@@ -390,6 +391,27 @@
  ],
  "recent": [
   {
+   "name": "sendourah",
+   "gamemode": "SMP",
+   "from": null,
+   "to": "LT4",
+   "at": "2026-12-29T12:22:55Z"
+  },
+  {
+   "name": "sendourah",
+   "gamemode": "UHC",
+   "from": "LT4",
+   "to": "HT4",
+   "at": "2026-12-29T12:22:33Z"
+  },
+  {
+   "name": "sendourah",
+   "gamemode": "Netherite Pot",
+   "from": "HT5",
+   "to": "LT4",
+   "at": "2026-12-29T12:22:10Z"
+  },
+  {
    "name": "DaiviK2376",
    "gamemode": "Sword",
    "from": "LT3",
@@ -472,27 +494,6 @@
    "from": "HT4",
    "to": "LT3",
    "at": "2026-12-27T16:50:42Z"
-  },
-  {
-   "name": "HeroGamer1095",
-   "gamemode": "SMP",
-   "from": "HT4",
-   "to": "LT3",
-   "at": "2026-12-27T16:36:14Z"
-  },
-  {
-   "name": "Dager gamer1",
-   "gamemode": "Crystal",
-   "from": "LT4",
-   "to": "LT5",
-   "at": "2026-12-27T12:46:37Z"
-  },
-  {
-   "name": "TGR_DEVIL555",
-   "gamemode": "Mace",
-   "from": "HT4",
-   "to": "LT3",
-   "at": "2026-12-27T12:22:41Z"
   }
  ]
 }
