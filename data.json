@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:50:22Z",
+ "generated_at": "2026-12-29T06:53:59Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -211,6 +211,21 @@
   },
   {
    "rank": 8,
+   "name": "Dager gamer1",
+   "points": 23,
+   "best": "HT4",
+   "tiers": {
+    "Axe": "HT4",
+    "Crystal": "LT5",
+    "Diamond Pot": "LT4",
+    "Mace": "HT4",
+    "Netherite Pot": "LT4",
+    "Sword": "HT4",
+    "UHC": "HT4"
+   }
+  },
+  {
+   "rank": 9,
    "name": "ff pro ry",
    "points": 22,
    "best": "HT4",
@@ -222,21 +237,6 @@
     "Netherite Pot": "LT4",
     "Sword": "HT4",
     "UHC": "LT4"
-   }
-  },
-  {
-   "rank": 9,
-   "name": "Dager gamer1",
-   "points": 21,
-   "best": "HT4",
-   "tiers": {
-    "Axe": "HT5",
-    "Crystal": "LT5",
-    "Diamond Pot": "LT4",
-    "Mace": "HT4",
-    "Netherite Pot": "LT4",
-    "Sword": "HT4",
-    "UHC": "HT4"
    }
   },
   {
@@ -387,6 +387,13 @@
  ],
  "recent": [
   {
+   "name": "Dager gamer1",
+   "gamemode": "Axe",
+   "from": "HT5",
+   "to": "HT4",
+   "at": "2026-12-29T06:53:31Z"
+  },
+  {
    "name": "MIDKNIGHT8227",
    "gamemode": "Axe",
    "from": "HT4",
@@ -483,13 +490,6 @@
    "from": null,
    "to": "LT3",
    "at": "2026-12-26T16:01:32Z"
-  },
-  {
-   "name": "MIDKNIGHT8227",
-   "gamemode": "Sword",
-   "from": "LT5",
-   "to": "LT3",
-   "at": "2026-12-26T08:49:06Z"
   }
  ]
 }
