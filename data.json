@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:24:00Z",
+ "generated_at": "2026-12-29T12:48:59Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -167,6 +167,22 @@
   },
   {
    "rank": 5,
+   "name": "Dager gamer1",
+   "points": 27,
+   "best": "HT4",
+   "tiers": {
+    "Axe": "HT4",
+    "Crystal": "LT5",
+    "Diamond Pot": "LT4",
+    "Mace": "HT4",
+    "Netherite Pot": "LT4",
+    "SMP": "HT4",
+    "Sword": "HT4",
+    "UHC": "HT4"
+   }
+  },
+  {
+   "rank": 6,
    "name": "WALLIIBABA",
    "points": 27,
    "best": "HT4",
@@ -182,7 +198,7 @@
    }
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "TGR_DEVIL555",
    "points": 26,
    "best": "LT3",
@@ -198,7 +214,7 @@
    }
   },
   {
-   "rank": 7,
+   "rank": 8,
    "name": "Piyushplayzz888",
    "points": 24,
    "best": "LT3",
@@ -208,21 +224,6 @@
     "SMP": "LT3",
     "Sword": "LT3",
     "UHC": "LT3"
-   }
-  },
-  {
-   "rank": 8,
-   "name": "Dager gamer1",
-   "points": 23,
-   "best": "HT4",
-   "tiers": {
-    "Axe": "HT4",
-    "Crystal": "LT5",
-    "Diamond Pot": "LT4",
-    "Mace": "HT4",
-    "Netherite Pot": "LT4",
-    "Sword": "HT4",
-    "UHC": "HT4"
    }
   },
   {
@@ -391,6 +392,13 @@
  ],
  "recent": [
   {
+   "name": "Dager gamer1",
+   "gamemode": "SMP",
+   "from": null,
+   "to": "HT4",
+   "at": "2026-12-29T12:45:29Z"
+  },
+  {
    "name": "sendourah",
    "gamemode": "SMP",
    "from": null,
@@ -487,13 +495,6 @@
    "from": "HT5",
    "to": "HT4",
    "at": "2026-12-29T06:53:31Z"
-  },
-  {
-   "name": "MIDKNIGHT8227",
-   "gamemode": "Axe",
-   "from": "HT4",
-   "to": "LT3",
-   "at": "2026-12-27T16:50:42Z"
   }
  ]
 }
