@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:18:59Z",
+ "generated_at": "2026-12-29T16:33:59Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -275,10 +275,10 @@
   {
    "rank": 12,
    "name": "AZIBGAMINGYT",
-   "points": 20,
+   "points": 21,
    "best": "LT3",
    "tiers": {
-    "Axe": "LT4",
+    "Axe": "HT4",
     "Crystal": "HT4",
     "Mace": "LT3",
     "SMP": "HT5",
@@ -393,6 +393,13 @@
  ],
  "recent": [
   {
+   "name": "AZIBGAMINGYT",
+   "gamemode": "Axe",
+   "from": "LT4",
+   "to": "HT4",
+   "at": "2026-12-29T16:31:28Z"
+  },
+  {
    "name": "Fre1zee",
    "gamemode": "Diamond Pot",
    "from": null,
@@ -489,13 +496,6 @@
    "from": null,
    "to": "HT5",
    "at": "2026-12-29T10:54:05Z"
-  },
-  {
-   "name": "Fre1zee",
-   "gamemode": "SMP",
-   "from": null,
-   "to": "HT5",
-   "at": "2026-12-29T10:08:30Z"
   }
  ]
 }
