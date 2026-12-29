@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:08:59Z",
+ "generated_at": "2026-12-29T10:58:59Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -139,12 +139,13 @@
   {
    "rank": 3,
    "name": "SasukeUlciha",
-   "points": 30,
+   "points": 33,
    "best": "LT3",
    "tiers": {
     "Axe": "LT3",
     "Crystal": "LT3",
     "Diamond Pot": "LT3",
+    "Mace": "LT4",
     "SMP": "LT3",
     "Sword": "LT3",
     "UHC": "LT3"
@@ -389,6 +390,20 @@
  ],
  "recent": [
   {
+   "name": "SasukeUlciha",
+   "gamemode": "Mace",
+   "from": "HT5",
+   "to": "LT4",
+   "at": "2026-12-29T10:56:24Z"
+  },
+  {
+   "name": "SasukeUlciha",
+   "gamemode": "Mace",
+   "from": null,
+   "to": "HT5",
+   "at": "2026-12-29T10:54:05Z"
+  },
+  {
    "name": "Fre1zee",
    "gamemode": "SMP",
    "from": null,
@@ -478,20 +493,6 @@
    "from": null,
    "to": "LT3",
    "at": "2026-12-26T16:22:34Z"
-  },
-  {
-   "name": "Piyushplayzz888",
-   "gamemode": "Diamond Pot",
-   "from": "HT4",
-   "to": "LT3",
-   "at": "2026-12-26T16:04:13Z"
-  },
-  {
-   "name": "Piyushplayzz888",
-   "gamemode": "SMP",
-   "from": null,
-   "to": "LT3",
-   "at": "2026-12-26T16:03:51Z"
   }
  ]
 }
