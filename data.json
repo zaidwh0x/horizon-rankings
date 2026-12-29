@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:33:59Z",
+ "generated_at": "2026-12-29T09:48:59Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -255,6 +255,20 @@
   },
   {
    "rank": 11,
+   "name": "Fre1zee",
+   "points": 19,
+   "best": "HT4",
+   "tiers": {
+    "Axe": "HT4",
+    "Crystal": "LT4",
+    "Mace": "HT4",
+    "Netherite Pot": "LT4",
+    "Sword": "LT4",
+    "UHC": "HT5"
+   }
+  },
+  {
+   "rank": 12,
    "name": "SweetCatPookie",
    "points": 18,
    "best": "HT4",
@@ -268,7 +282,7 @@
    "skin_url": "https://raw.githubusercontent.com/zaidwh0x/horizon-rankings/main/skins/1574501208587239484_1553724066739912815.png"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "sendourah",
    "points": 17,
    "best": "HT4",
@@ -279,19 +293,6 @@
     "Netherite Pot": "HT5",
     "Sword": "HT4",
     "UHC": "LT4"
-   }
-  },
-  {
-   "rank": 13,
-   "name": "Fre1zee",
-   "points": 16,
-   "best": "HT4",
-   "tiers": {
-    "Axe": "HT4",
-    "Crystal": "LT4",
-    "Mace": "HT4",
-    "Sword": "LT4",
-    "UHC": "HT5"
    }
   },
   {
@@ -386,6 +387,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "Fre1zee",
+   "gamemode": "Netherite Pot",
+   "from": null,
+   "to": "LT4",
+   "at": "2026-12-29T09:47:57Z"
+  },
   {
    "name": "Fre1zee",
    "gamemode": "Axe",
@@ -483,13 +491,6 @@
    "from": null,
    "to": "HT4",
    "at": "2026-12-26T16:02:38Z"
-  },
-  {
-   "name": "Piyushplayzz888",
-   "gamemode": "Netherite Pot",
-   "from": null,
-   "to": "HT4",
-   "at": "2026-12-26T16:02:20Z"
   }
  ]
 }
