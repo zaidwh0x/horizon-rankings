@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:58:59Z",
+ "generated_at": "2026-12-30T10:43:59Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -327,21 +327,22 @@
   },
   {
    "rank": 16,
+   "name": "DanishOGBOY",
+   "points": 7,
+   "best": "HT4",
+   "tiers": {
+    "Axe": "LT4",
+    "Mace": "HT4"
+   }
+  },
+  {
+   "rank": 17,
    "name": "DarkPrim9715",
    "points": 7,
    "best": "HT4",
    "tiers": {
     "Axe": "HT4",
     "Sword": "LT4"
-   }
-  },
-  {
-   "rank": 17,
-   "name": "DanishOGBOY",
-   "points": 4,
-   "best": "HT4",
-   "tiers": {
-    "Mace": "HT4"
    }
   },
   {
@@ -401,6 +402,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "DanishOGBOY",
+   "gamemode": "Axe",
+   "from": null,
+   "to": "LT4",
+   "at": "2026-12-30T10:41:21Z"
+  },
   {
    "name": "DanishOGBOY",
    "gamemode": "Mace",
@@ -498,13 +506,6 @@
    "from": "LT3",
    "to": "HT3",
    "at": "2026-12-29T11:43:22Z"
-  },
-  {
-   "name": "HeroGamer1095",
-   "gamemode": "Sword",
-   "from": "HT3",
-   "to": "LT2",
-   "at": "2026-12-29T11:42:01Z"
   }
  ]
 }
