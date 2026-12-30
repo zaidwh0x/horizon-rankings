@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T10:43:59Z",
+ "generated_at": "2026-12-30T11:23:59Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -228,22 +228,6 @@
   },
   {
    "rank": 9,
-   "name": "Fre1zee",
-   "points": 23,
-   "best": "HT4",
-   "tiers": {
-    "Axe": "HT4",
-    "Crystal": "LT4",
-    "Diamond Pot": "HT5",
-    "Mace": "HT4",
-    "Netherite Pot": "LT4",
-    "SMP": "HT5",
-    "Sword": "LT4",
-    "UHC": "HT5"
-   }
-  },
-  {
-   "rank": 10,
    "name": "ff pro ry",
    "points": 22,
    "best": "HT4",
@@ -258,7 +242,7 @@
    }
   },
   {
-   "rank": 11,
+   "rank": 10,
    "name": "sendourah",
    "points": 22,
    "best": "HT4",
@@ -273,7 +257,7 @@
    }
   },
   {
-   "rank": 12,
+   "rank": 11,
    "name": "AZIBGAMINGYT",
    "points": 21,
    "best": "LT3",
@@ -284,6 +268,22 @@
     "SMP": "HT5",
     "Sword": "LT4",
     "UHC": "LT4"
+   }
+  },
+  {
+   "rank": 12,
+   "name": "Fre1zee",
+   "points": 20,
+   "best": "LT4",
+   "tiers": {
+    "Axe": "HT5",
+    "Crystal": "LT4",
+    "Diamond Pot": "HT5",
+    "Mace": "LT4",
+    "Netherite Pot": "LT4",
+    "SMP": "HT5",
+    "Sword": "LT4",
+    "UHC": "HT5"
    }
   },
   {
@@ -403,6 +403,20 @@
  ],
  "recent": [
   {
+   "name": "Fre1zee",
+   "gamemode": "Mace",
+   "from": "HT4",
+   "to": "LT4",
+   "at": "2026-12-30T11:22:44Z"
+  },
+  {
+   "name": "Fre1zee",
+   "gamemode": "Axe",
+   "from": "HT4",
+   "to": "HT5",
+   "at": "2026-12-30T11:22:14Z"
+  },
+  {
    "name": "DanishOGBOY",
    "gamemode": "Axe",
    "from": null,
@@ -492,20 +506,6 @@
    "from": "LT3",
    "to": "HT3",
    "at": "2026-12-29T12:02:59Z"
-  },
-  {
-   "name": "SasukeUlciha",
-   "gamemode": "Axe",
-   "from": "LT3",
-   "to": "HT3",
-   "at": "2026-12-29T11:46:51Z"
-  },
-  {
-   "name": "SasukeUlciha",
-   "gamemode": "Sword",
-   "from": "LT3",
-   "to": "HT3",
-   "at": "2026-12-29T11:43:22Z"
   }
  ]
 }
