@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:33:59Z",
+ "generated_at": "2026-12-30T09:58:59Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -337,7 +337,7 @@
   },
   {
    "rank": 17,
-   "name": "harpyeagleMc",
+   "name": "DanishOGBOY",
    "points": 4,
    "best": "HT4",
    "tiers": {
@@ -346,6 +346,15 @@
   },
   {
    "rank": 18,
+   "name": "harpyeagleMc",
+   "points": 4,
+   "best": "HT4",
+   "tiers": {
+    "Mace": "HT4"
+   }
+  },
+  {
+   "rank": 19,
    "name": "HeroGamer1096",
    "points": 4,
    "best": "HT4",
@@ -355,7 +364,7 @@
    "skin_url": "https://raw.githubusercontent.com/zaidwh0x/horizon-rankings/main/skins/1574501208587239484_1575587212295147553.png"
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "PrinceErmineMC",
    "points": 4,
    "best": "HT4",
@@ -364,7 +373,7 @@
    }
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "REYAN2482",
    "points": 4,
    "best": "HT4",
@@ -373,7 +382,7 @@
    }
   },
   {
-   "rank": 21,
+   "rank": 22,
    "name": "FameyMC",
    "points": 3,
    "best": "LT4",
@@ -382,7 +391,7 @@
    }
   },
   {
-   "rank": 22,
+   "rank": 23,
    "name": "Galaxyhunter962",
    "points": 2,
    "best": "HT5",
@@ -392,6 +401,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "DanishOGBOY",
+   "gamemode": "Mace",
+   "from": null,
+   "to": "HT4",
+   "at": "2026-12-30T09:56:45Z"
+  },
   {
    "name": "Dager gamer1",
    "gamemode": "Crystal",
@@ -489,13 +505,6 @@
    "from": "HT3",
    "to": "LT2",
    "at": "2026-12-29T11:42:01Z"
-  },
-  {
-   "name": "SasukeUlciha",
-   "gamemode": "Mace",
-   "from": "HT5",
-   "to": "LT4",
-   "at": "2026-12-29T10:56:24Z"
   }
  ]
 }
