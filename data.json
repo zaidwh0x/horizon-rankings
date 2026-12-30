@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:08:59Z",
+ "generated_at": "2026-12-30T13:48:59Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -313,6 +313,16 @@
   },
   {
    "rank": 15,
+   "name": "Mastergaming521",
+   "points": 12,
+   "best": "LT2",
+   "tiers": {
+    "Crystal": "LT2",
+    "Sword": "LT3"
+   }
+  },
+  {
+   "rank": 16,
    "name": "ZaidWh0",
    "points": 10,
    "best": "LT3",
@@ -323,15 +333,6 @@
     "SMP": "LT5",
     "Sword": "LT3",
     "UHC": "LT5"
-   }
-  },
-  {
-   "rank": 16,
-   "name": "Mastergaming521",
-   "points": 7,
-   "best": "LT2",
-   "tiers": {
-    "Crystal": "LT2"
    }
   },
   {
@@ -411,6 +412,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "Mastergaming521",
+   "gamemode": "Sword",
+   "from": null,
+   "to": "LT3",
+   "at": "2026-12-30T13:45:24Z"
+  },
   {
    "name": "Mastergaming521",
    "gamemode": "Crystal",
@@ -508,13 +516,6 @@
    "from": "LT4",
    "to": "HT4",
    "at": "2026-12-29T12:22:33Z"
-  },
-  {
-   "name": "sendourah",
-   "gamemode": "Netherite Pot",
-   "from": "HT5",
-   "to": "LT4",
-   "at": "2026-12-29T12:22:10Z"
   }
  ]
 }
