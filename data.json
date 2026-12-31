@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T05:33:59Z",
+ "generated_at": "2026-12-31T07:43:59Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -339,10 +339,11 @@
   {
    "rank": 17,
    "name": "DanishOGBOY",
-   "points": 7,
+   "points": 10,
    "best": "HT4",
    "tiers": {
     "Axe": "LT4",
+    "Crystal": "LT4",
     "Mace": "HT4"
    }
   },
@@ -413,6 +414,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "DanishOGBOY",
+   "gamemode": "Crystal",
+   "from": null,
+   "to": "LT4",
+   "at": "2026-12-31T07:39:24Z"
+  },
   {
    "name": "FameyMC",
    "gamemode": "Mace",
@@ -510,13 +518,6 @@
    "from": "HT4",
    "to": "LT4",
    "at": "2026-12-29T13:41:31Z"
-  },
-  {
-   "name": "Dager gamer1",
-   "gamemode": "Mace",
-   "from": "HT4",
-   "to": "LT3",
-   "at": "2026-12-29T12:51:37Z"
   }
  ]
 }
