@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:13:59Z",
+ "generated_at": "2026-12-31T05:33:59Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -358,7 +358,7 @@
   },
   {
    "rank": 19,
-   "name": "harpyeagleMc",
+   "name": "FameyMC",
    "points": 4,
    "best": "HT4",
    "tiers": {
@@ -367,6 +367,15 @@
   },
   {
    "rank": 20,
+   "name": "harpyeagleMc",
+   "points": 4,
+   "best": "HT4",
+   "tiers": {
+    "Mace": "HT4"
+   }
+  },
+  {
+   "rank": 21,
    "name": "HeroGamer1096",
    "points": 4,
    "best": "HT4",
@@ -376,7 +385,7 @@
    "skin_url": "https://raw.githubusercontent.com/zaidwh0x/horizon-rankings/main/skins/1574501208587239484_1575587212295147553.png"
   },
   {
-   "rank": 21,
+   "rank": 22,
    "name": "PrinceErmineMC",
    "points": 4,
    "best": "HT4",
@@ -385,21 +394,12 @@
    }
   },
   {
-   "rank": 22,
+   "rank": 23,
    "name": "REYAN2482",
    "points": 4,
    "best": "HT4",
    "tiers": {
     "Crystal": "HT4"
-   }
-  },
-  {
-   "rank": 23,
-   "name": "FameyMC",
-   "points": 3,
-   "best": "LT4",
-   "tiers": {
-    "Mace": "LT4"
    }
   },
   {
@@ -413,6 +413,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "FameyMC",
+   "gamemode": "Mace",
+   "from": "LT4",
+   "to": "HT4",
+   "at": "2026-12-31T05:33:19Z"
+  },
   {
    "name": "HeroGamer1095",
    "gamemode": "Netherite Pot",
@@ -510,13 +517,6 @@
    "from": "HT4",
    "to": "LT3",
    "at": "2026-12-29T12:51:37Z"
-  },
-  {
-   "name": "Dager gamer1",
-   "gamemode": "SMP",
-   "from": null,
-   "to": "HT4",
-   "at": "2026-12-29T12:45:29Z"
   }
  ]
 }
