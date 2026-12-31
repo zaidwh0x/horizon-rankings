@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:08:59Z",
+ "generated_at": "2026-12-31T04:13:59Z",
  "server": "Horizon Games | SMP • Tierlist • Invite Rewards",
  "tiers": [
   "HT1",
@@ -107,14 +107,14 @@
   {
    "rank": 1,
    "name": "HeroGamer1095",
-   "points": 40,
+   "points": 41,
    "best": "LT2",
    "tiers": {
     "Axe": "HT3",
     "Crystal": "HT4",
     "Diamond Pot": "LT3",
     "Mace": "HT4",
-    "Netherite Pot": "LT3",
+    "Netherite Pot": "HT3",
     "SMP": "LT3",
     "Sword": "LT2",
     "UHC": "HT4"
@@ -414,6 +414,13 @@
  ],
  "recent": [
   {
+   "name": "HeroGamer1095",
+   "gamemode": "Netherite Pot",
+   "from": "LT3",
+   "to": "HT3",
+   "at": "2026-12-31T04:13:58Z"
+  },
+  {
    "name": "SasukeUlciha",
    "gamemode": "Netherite Pot",
    "from": null,
@@ -510,13 +517,6 @@
    "from": null,
    "to": "HT4",
    "at": "2026-12-29T12:45:29Z"
-  },
-  {
-   "name": "sendourah",
-   "gamemode": "SMP",
-   "from": null,
-   "to": "LT4",
-   "at": "2026-12-29T12:22:55Z"
   }
  ]
 }
