@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:35:39Z",
+ "generated_at": "2026-12-31T20:35:39Z",
  "server": "Horizon Games",
  "tiers": [
   "HT1",
@@ -405,6 +405,15 @@
   },
   {
    "rank": 24,
+   "name": "WittedApexYT",
+   "points": 3,
+   "best": "LT4",
+   "tiers": {
+    "Mace": "LT4"
+   }
+  },
+  {
+   "rank": 25,
    "name": "Galaxyhunter962",
    "points": 2,
    "best": "HT5",
@@ -414,6 +423,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "WittedApexYT",
+   "gamemode": "Mace",
+   "from": null,
+   "to": "LT4",
+   "at": "2026-12-31T20:33:13Z"
+  },
   {
    "name": "DanishOGBOY",
    "gamemode": "Crystal",
@@ -511,13 +527,6 @@
    "from": "LT4",
    "to": "HT4",
    "at": "2026-12-29T14:02:33Z"
-  },
-  {
-   "name": "sendourah",
-   "gamemode": "Sword",
-   "from": "HT4",
-   "to": "LT4",
-   "at": "2026-12-29T13:41:31Z"
   }
  ]
 }
