@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:00:39Z",
+ "generated_at": "2027-01-01T11:05:39Z",
  "server": "Horizon Games",
  "tiers": [
   "HT1",
@@ -155,12 +155,12 @@
   {
    "rank": 4,
    "name": "Dager gamer1",
-   "points": 29,
+   "points": 28,
    "best": "LT3",
    "tiers": {
     "Axe": "HT4",
     "Crystal": "LT4",
-    "Diamond Pot": "LT4",
+    "Diamond Pot": "HT5",
     "Mace": "LT3",
     "Netherite Pot": "LT4",
     "SMP": "HT4",
@@ -434,6 +434,13 @@
  "recent": [
   {
    "name": "Dager gamer1",
+   "gamemode": "Diamond Pot",
+   "from": "LT4",
+   "to": "HT5",
+   "at": "2027-01-01T11:01:09Z"
+  },
+  {
+   "name": "Dager gamer1",
    "gamemode": "Sword",
    "from": "HT4",
    "to": "LT4",
@@ -529,13 +536,6 @@
    "from": "LT5",
    "to": "LT4",
    "at": "2026-12-30T09:29:05Z"
-  },
-  {
-   "name": "AZIBGAMINGYT",
-   "gamemode": "Axe",
-   "from": "LT4",
-   "to": "HT4",
-   "at": "2026-12-29T16:31:28Z"
   }
  ]
 }
