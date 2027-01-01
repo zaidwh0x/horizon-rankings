@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:35:39Z",
+ "generated_at": "2027-01-01T03:10:39Z",
  "server": "Horizon Games",
  "tiers": [
   "HT1",
@@ -359,6 +359,15 @@
   },
   {
    "rank": 19,
+   "name": "DarkAyush123168",
+   "points": 6,
+   "best": "HT3",
+   "tiers": {
+    "Mace": "HT3"
+   }
+  },
+  {
+   "rank": 20,
    "name": "FameyMC",
    "points": 4,
    "best": "HT4",
@@ -367,7 +376,7 @@
    }
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "harpyeagleMc",
    "points": 4,
    "best": "HT4",
@@ -376,7 +385,7 @@
    }
   },
   {
-   "rank": 21,
+   "rank": 22,
    "name": "HeroGamer1096",
    "points": 4,
    "best": "HT4",
@@ -386,7 +395,7 @@
    "skin_url": "https://raw.githubusercontent.com/zaidwh0x/horizon-rankings/main/skins/1574501208587239484_1575587212295147553.png"
   },
   {
-   "rank": 22,
+   "rank": 23,
    "name": "PrinceErmineMC",
    "points": 4,
    "best": "HT4",
@@ -395,7 +404,7 @@
    }
   },
   {
-   "rank": 23,
+   "rank": 24,
    "name": "REYAN2482",
    "points": 4,
    "best": "HT4",
@@ -404,7 +413,7 @@
    }
   },
   {
-   "rank": 24,
+   "rank": 25,
    "name": "WittedApexYT",
    "points": 3,
    "best": "LT4",
@@ -413,7 +422,7 @@
    }
   },
   {
-   "rank": 25,
+   "rank": 26,
    "name": "Galaxyhunter962",
    "points": 2,
    "best": "HT5",
@@ -423,6 +432,13 @@
   }
  ],
  "recent": [
+  {
+   "name": "DarkAyush123168",
+   "gamemode": "Mace",
+   "from": null,
+   "to": "HT3",
+   "at": "2027-01-01T03:09:07Z"
+  },
   {
    "name": "WittedApexYT",
    "gamemode": "Mace",
@@ -520,13 +536,6 @@
    "from": null,
    "to": "HT5",
    "at": "2026-12-29T14:16:37Z"
-  },
-  {
-   "name": "sendourah",
-   "gamemode": "Sword",
-   "from": "LT4",
-   "to": "HT4",
-   "at": "2026-12-29T14:02:33Z"
   }
  ]
 }
